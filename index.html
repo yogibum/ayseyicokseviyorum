@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbd0e0">
+  <title>AYŞE'Yİ ÇOK SEVİYORUM</title>
+  <style>
+    body {
+      margin: 0;
+      background: #fbd0e0;
+      color: #80153f;
+      font-family: Georgia, serif;
+    }
+    main {
+      box-sizing: border-box;
+      position: relative;
+      isolation: isolate;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      overflow: hidden;
+      padding: 1.5rem;
+      padding: max(1.5rem, env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right))
+               max(1.5rem, env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+      background: radial-gradient(ellipse at 50% 40%, #fff3f7, #fbd0e0 64%, #f3a2bf);
+    }
+    h1 {
+      margin: 0;
+      text-align: center;
+      font-size: clamp(1.75rem, 10vw, 7.5rem);
+      line-height: 1.02;
+      letter-spacing: -.045em;
+    }
+    .heart {
+      position: absolute;
+      z-index: -1;
+      inset: var(--top) auto auto var(--left);
+      color: #b92861;
+      font: var(--size)/1 Georgia, serif;
+      opacity: .2;
+      animation: float var(--duration) ease-in-out var(--delay) infinite alternate;
+    }
+    @keyframes float {
+      from { transform: translateY(0) rotate(-12deg); opacity: .17; }
+      to { transform: translateY(-1.5rem) rotate(10deg); opacity: .35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .heart { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div aria-hidden="true">
+      <span class="heart" style="--top: 22%; --left: 16%; --size: 2rem; --duration: 5s; --delay: -2s">♥</span>
+      <span class="heart" style="--top: 29%; --left: 73%; --size: 1.25rem; --duration: 6s; --delay: -1s">♥</span>
+      <span class="heart" style="--top: 16%; --left: 82%; --size: 2.8rem; --duration: 7s; --delay: -4s">♥</span>
+      <span class="heart" style="--top: 77%; --left: 21%; --size: 1.3rem; --duration: 6s; --delay: -4s">♥</span>
+      <span class="heart" style="--top: 84%; --left: 11%; --size: 2.6rem; --duration: 7s; --delay: -3s">♥</span>
+      <span class="heart" style="--top: 80%; --left: 80%; --size: 2rem; --duration: 5s; --delay: -1s">♥</span>
+    </div>
+    <h1>AYŞE'Yİ ÇOK<br>SEVİYORUM</h1>
+  </main>
+</body>
+</html>
